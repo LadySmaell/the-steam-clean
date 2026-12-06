@@ -117,6 +117,16 @@
     "achievements": "8 / 21",
     "published": "2026-11-24",
     "url": "reviews/RockofAges3.html",
+    "featured": false
+         },
+{
+    "title": "ScourgeBringer",
+    "verdict": "Good",
+    "genre":"Action Roguelike",
+    "size": "Medium Clean",
+    "achievements": "29 / 42",
+    "published": "2026-12-06",
+    "url": "reviews/Scourgebringer.html",
     "featured": true
          }
 ]
