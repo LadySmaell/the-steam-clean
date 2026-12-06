@@ -8611,9 +8611,9 @@
   },
   {
     "name": "ScourgeBringer",
-    "achievements": "6/42",
+    "achievements": "29/42",
     "achievementPercentage": 0.1428571429,
-    "completed": false,
+    "completed":true,
     "completionNote": "",
     "mainStoryHours": 8.0,
     "mainExtrasHours": 11.5,
